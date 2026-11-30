@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T07:30:12+00:00",
+  "generated_utc": "2026-11-30T08:02:31+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 9.1,
-      "no2_ppb": 13.3,
+      "o3_ppb": 6.6,
+      "no2_ppb": 13.1,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 9 / NO2 13 ppb",
-      "pm25": 2.0,
-      "pm25_3h": 3.7,
-      "reading_time_utc": "2026-11-30T07:28+00:00"
+      "how": "PurpleAir + regional O3 7 / NO2 13 ppb",
+      "pm25": 1.7,
+      "pm25_3h": 2.7,
+      "reading_time_utc": "2026-11-30T08:00+00:00"
     },
     {
       "name": "Barrhead",
@@ -42,19 +42,19 @@
         197345,
         249951
       ],
-      "eaqhi": 2,
+      "eaqhi": 1,
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 8.4,
-      "no2_ppb": 7.5,
-      "formula": 2,
-      "pm_only": 2,
+      "o3_ppb": 6.5,
+      "no2_ppb": 7.2,
+      "formula": 1,
+      "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 8 / NO2 8 ppb",
-      "pm25": 10.3,
-      "pm25_3h": 9.6,
-      "reading_time_utc": "2026-11-30T07:29+00:00"
+      "how": "PurpleAir + regional O3 6 / NO2 7 ppb",
+      "pm25": 8.1,
+      "pm25_3h": 10.8,
+      "reading_time_utc": "2026-11-30T08:01+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 10.2,
-      "no2_ppb": 7.3,
+      "o3_ppb": 10.1,
+      "no2_ppb": 7.1,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
       "how": "PurpleAir + regional O3 10 / NO2 7 ppb",
-      "pm25": 5.2,
+      "pm25": 6.0,
       "pm25_3h": 6.6,
-      "reading_time_utc": "2026-11-30T07:29+00:00"
+      "reading_time_utc": "2026-11-30T08:01+00:00"
     }
   ]
 }
