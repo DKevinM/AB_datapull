@@ -15,8 +15,8 @@
         "ReadingDate": "2026-11-29T23:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T02:00:00+00:00",
         "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.41887497901917,
-        "forecast_spatial_weight": 0.5819,
+        "AQHI_forecast_3h": 2.41878509521484,
+        "forecast_spatial_weight": 0.4095,
         "met_forecast_time_utc": "2026-11-30T02:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -26,557 +26,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -112.86806,
-          53.68236
+          -110.452637,
+          54.604935
         ]
       },
       "properties": {
-        "StationName": "Elk Island",
-        "ReadingDate": "2026-11-29T23:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T02:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.88203525543213,
-        "forecast_spatial_weight": 0.5819,
-        "met_forecast_time_utc": "2026-11-30T02:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.925851,
-          53.805629
-        ]
-      },
-      "properties": {
-        "StationName": "Bruderheim",
-        "ReadingDate": "2026-11-29T23:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T02:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.78209090232849,
-        "forecast_spatial_weight": 0.5819,
-        "met_forecast_time_utc": "2026-11-30T02:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.105857,
-          53.951834
-        ]
-      },
-      "properties": {
-        "StationName": "Redwater",
-        "ReadingDate": "2026-11-29T23:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T02:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.63133442401886,
-        "forecast_spatial_weight": 0.5819,
-        "met_forecast_time_utc": "2026-11-30T02:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.64262,
-          57.14908
-        ]
-      },
-      "properties": {
-        "StationName": "Fort McKay South",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.18761944770813,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.64045,
-          57.18945
-        ]
-      },
-      "properties": {
-        "StationName": "Fort McKay",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.43376564979553,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.778004,
-          53.757334
-        ]
-      },
-      "properties": {
-        "StationName": "Lamont",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 2.19433689117432,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -119.3968,
-          55.1963
-        ]
-      },
-      "properties": {
-        "StationName": "Beaverlodge",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.64397478103638,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -110.681328,
-          50.049003
-        ]
-      },
-      "properties": {
-        "StationName": "Medicine Hat - Crescent Heights",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.66716194152832,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.1764,
-          58.7084
-        ]
-      },
-      "properties": {
-        "StationName": "Fort Chipewyan",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.69796669483185,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.9839737,
-          53.22002357
-        ]
-      },
-      "properties": {
-        "StationName": "Drayton Valley",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 2.44932174682617,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.1444,
-          53.5545
-        ]
-      },
-      "properties": {
-        "StationName": "Ardrossan",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 2.35077357292175,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.79354,
-          52.298677
-        ]
-      },
-      "properties": {
-        "StationName": "Red Deer - Riverside",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 2.04709339141846,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -116.395877,
-          53.593824
-        ]
-      },
-      "properties": {
-        "StationName": "Edson",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.49304926395416,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.800586,
-          49.716184
-        ]
-      },
-      "properties": {
-        "StationName": "Lethbridge",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.97462773323059,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.642376,
-          49.4621
-        ]
-      },
-      "properties": {
-        "StationName": "Raymond (Airpointer)",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.4087165594101,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.39047,
-          56.73344
-        ]
-      },
-      "properties": {
-        "StationName": "Fort McMurray Athabasca Valley",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.93039500713348,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.8075,
-          55.176667
-        ]
-      },
-      "properties": {
-        "StationName": "Grande Prairie - Henry Pirker",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.88540923595428,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.969792,
-          50.955118
-        ]
-      },
-      "properties": {
-        "StationName": "Calgary Southeast",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 3.0,
-        "AQHI_forecast_3h": 3.22389221191406,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.327174,
-          53.827241
-        ]
-      },
-      "properties": {
-        "StationName": "Gibbons",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.87746810913086,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.2015721,
-          53.30156091
-        ]
-      },
-      "properties": {
-        "StationName": "Genesee",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
+        "StationName": "Tamarack",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
         "AQHI": 1.0,
-        "AQHI_forecast_3h": 1.44460785388947,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.562705,
-          53.564485
-        ]
-      },
-      "properties": {
-        "StationName": "Woodcroft",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 2.0473358631134,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.139072,
-          51.082631
-        ]
-      },
-      "properties": {
-        "StationName": "Calgary Varsity",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.8401460647583,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.0913947,
-          53.1325994
-        ]
-      },
-      "properties": {
-        "StationName": "Steeper",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.64939975738525,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -111.47637,
-          56.75135
-        ]
-      },
-      "properties": {
-        "StationName": "Fort McMurray Patricia McInnes",
-        "ReadingDate": "2026-11-30T00:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T03:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.94899809360504,
-        "forecast_spatial_weight": 0.7485,
-        "met_forecast_time_utc": "2026-11-30T03:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -119.086667,
-          55.752778
-        ]
-      },
-      "properties": {
-        "StationName": "Happy Valley",
-        "ReadingDate": "2026-11-30T01:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 1.38023197650909,
-        "forecast_spatial_weight": 0.842,
-        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.52701,
-          53.49778
-        ]
-      },
-      "properties": {
-        "StationName": "Edmonton Lendrum",
-        "ReadingDate": "2026-11-30T01:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
-        "AQHI": 2.0,
-        "AQHI_forecast_3h": 2.13385772705078,
-        "forecast_spatial_weight": 0.9152,
-        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.008836,
-          51.030789
-        ]
-      },
-      "properties": {
-        "StationName": "Calgary Central Inglewood",
-        "ReadingDate": "2026-11-30T01:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
-        "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.83857893943787,
-        "forecast_spatial_weight": 0.9152,
-        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.48596,
-          53.54948
-        ]
-      },
-      "properties": {
-        "StationName": "Edmonton McCauley",
-        "ReadingDate": "2026-11-30T01:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
-        "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.9839494228363,
-        "forecast_spatial_weight": 0.9152,
+        "AQHI_forecast_3h": 1.1419506072998,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -595,8 +55,8 @@
         "ReadingDate": "2026-11-30T01:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
         "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.85429000854492,
-        "forecast_spatial_weight": 0.9152,
+        "AQHI_forecast_3h": 2.85440135002136,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -606,37 +66,57 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -110.452637,
-          54.604935
+          -111.39047,
+          56.73344
         ]
       },
       "properties": {
-        "StationName": "Tamarack",
-        "ReadingDate": "2026-11-30T01:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
-        "AQHI": 1.0,
-        "AQHI_forecast_3h": 1.14202952384949,
-        "forecast_spatial_weight": 0.9152,
-        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -114.037677,
-          51.268227
-        ]
-      },
-      "properties": {
-        "StationName": "Airdrie",
+        "StationName": "Fort McMurray Athabasca Valley",
         "ReadingDate": "2026-11-30T01:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
         "AQHI": 2.0,
-        "AQHI_forecast_3h": 2.0093846321106,
-        "forecast_spatial_weight": 0.9152,
+        "AQHI_forecast_3h": 2.00863075256348,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.642376,
+          49.4621
+        ]
+      },
+      "properties": {
+        "StationName": "Raymond (Airpointer)",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 1.0,
+        "AQHI_forecast_3h": 1.34080731868744,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.681328,
+          50.049003
+        ]
+      },
+      "properties": {
+        "StationName": "Medicine Hat - Crescent Heights",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.78150236606598,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -655,8 +135,8 @@
         "ReadingDate": "2026-11-30T01:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
         "AQHI": 1.0,
-        "AQHI_forecast_3h": 1.08368825912476,
-        "forecast_spatial_weight": 0.9152,
+        "AQHI_forecast_3h": 1.08368349075317,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -666,17 +146,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.078872,
-          55.63233
+          -113.79354,
+          52.298677
         ]
       },
       "properties": {
-        "StationName": "Conklin Community",
+        "StationName": "Red Deer - Riverside",
         "ReadingDate": "2026-11-30T01:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
-        "AQHI": 1.0,
-        "AQHI_forecast_3h": 1.00972235202789,
-        "forecast_spatial_weight": 0.9152,
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.08022284507751,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -686,17 +166,97 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.5846086,
-          53.3927365
+          -113.105857,
+          53.951834
         ]
       },
       "properties": {
-        "StationName": "Hinton-Hillcrest",
+        "StationName": "Redwater",
         "ReadingDate": "2026-11-30T01:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
-        "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.59106040000916,
-        "forecast_spatial_weight": 0.9152,
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.86603224277496,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.64262,
+          57.14908
+        ]
+      },
+      "properties": {
+        "StationName": "Fort McKay South",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.84605920314789,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.86806,
+          53.68236
+        ]
+      },
+      "properties": {
+        "StationName": "Elk Island",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.58871424198151,
+        "forecast_spatial_weight": 0.624,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.3968,
+          55.1963
+        ]
+      },
+      "properties": {
+        "StationName": "Beaverlodge",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.60575568675995,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.800586,
+          49.716184
+        ]
+      },
+      "properties": {
+        "StationName": "Lethbridge",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.00132870674133,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -716,7 +276,7 @@
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
         "AQHI": 1.0,
         "AQHI_forecast_3h": 1.0,
-        "forecast_spatial_weight": 0.9152,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -726,17 +286,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.80948,
-          54.395492
+          -117.0913947,
+          53.1325994
         ]
       },
       "properties": {
-        "StationName": "Fox Creek",
+        "StationName": "Steeper",
         "ReadingDate": "2026-11-30T01:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
         "AQHI": 2.0,
-        "AQHI_forecast_3h": 2.24777603149414,
-        "forecast_spatial_weight": 0.842,
+        "AQHI_forecast_3h": 1.82321500778198,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -746,37 +306,57 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -111.863622,
-          50.558872
+          -114.008836,
+          51.030789
         ]
       },
       "properties": {
-        "StationName": "Brooks Meadowplace",
-        "ReadingDate": "2026-11-30T01:00:00+00:00",
-        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
-        "AQHI": 1.0,
-        "AQHI_forecast_3h": 1.39126777648926,
-        "forecast_spatial_weight": 0.7688,
-        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
-        "missing_feature_count": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -113.36797,
-          53.54801
-        ]
-      },
-      "properties": {
-        "StationName": "Edmonton East",
+        "StationName": "Calgary Central Inglewood",
         "ReadingDate": "2026-11-30T01:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
         "AQHI": 3.0,
-        "AQHI_forecast_3h": 2.54812288284302,
-        "forecast_spatial_weight": 0.9152,
+        "AQHI_forecast_3h": 2.84957790374756,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.778004,
+          53.757334
+        ]
+      },
+      "properties": {
+        "StationName": "Lamont",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.04884004592896,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.48596,
+          53.54948
+        ]
+      },
+      "properties": {
+        "StationName": "Edmonton McCauley",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 3.0,
+        "AQHI_forecast_3h": 2.9838855266571,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
         "missing_feature_count": 0
       }
@@ -795,9 +375,429 @@
         "ReadingDate": "2026-11-30T01:00:00+00:00",
         "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
         "AQHI": 1.0,
-        "AQHI_forecast_3h": 1.10437178611755,
-        "forecast_spatial_weight": 0.9152,
+        "AQHI_forecast_3h": 1.10436797142029,
+        "forecast_spatial_weight": 0.7428,
         "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.1444,
+          53.5545
+        ]
+      },
+      "properties": {
+        "StationName": "Ardrossan",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.21284961700439,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.47637,
+          56.75135
+        ]
+      },
+      "properties": {
+        "StationName": "Fort McMurray Patricia McInnes",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.02439785003662,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.037677,
+          51.268227
+        ]
+      },
+      "properties": {
+        "StationName": "Airdrie",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.92570233345032,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.8075,
+          55.176667
+        ]
+      },
+      "properties": {
+        "StationName": "Grande Prairie - Henry Pirker",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.1081280708313,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.078872,
+          55.63233
+        ]
+      },
+      "properties": {
+        "StationName": "Conklin Community",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 1.0,
+        "AQHI_forecast_3h": 1.0097177028656,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.9839737,
+          53.22002357
+        ]
+      },
+      "properties": {
+        "StationName": "Drayton Valley",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.53997731208801,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.969792,
+          50.955118
+        ]
+      },
+      "properties": {
+        "StationName": "Calgary Southeast",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 4.0,
+        "AQHI_forecast_3h": 3.63211107254028,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.925851,
+          53.805629
+        ]
+      },
+      "properties": {
+        "StationName": "Bruderheim",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.53172159194946,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.327174,
+          53.827241
+        ]
+      },
+      "properties": {
+        "StationName": "Gibbons",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.1369743347168,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.5846086,
+          53.3927365
+        ]
+      },
+      "properties": {
+        "StationName": "Hinton-Hillcrest",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 3.0,
+        "AQHI_forecast_3h": 2.59117269515991,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.2015721,
+          53.30156091
+        ]
+      },
+      "properties": {
+        "StationName": "Genesee",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.65655219554901,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.64045,
+          57.18945
+        ]
+      },
+      "properties": {
+        "StationName": "Fort McKay",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 3.0,
+        "AQHI_forecast_3h": 2.42457628250122,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.562705,
+          53.564485
+        ]
+      },
+      "properties": {
+        "StationName": "Woodcroft",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.4420440196991,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.395877,
+          53.593824
+        ]
+      },
+      "properties": {
+        "StationName": "Edson",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.01536512374878,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.139072,
+          51.082631
+        ]
+      },
+      "properties": {
+        "StationName": "Calgary Varsity",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 3.0,
+        "AQHI_forecast_3h": 2.67110729217529,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.1764,
+          58.7084
+        ]
+      },
+      "properties": {
+        "StationName": "Fort Chipewyan",
+        "ReadingDate": "2026-11-30T01:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T04:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.6723473072052,
+        "forecast_spatial_weight": 0.7428,
+        "met_forecast_time_utc": "2026-11-30T04:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.52701,
+          53.49778
+        ]
+      },
+      "properties": {
+        "StationName": "Edmonton Lendrum",
+        "ReadingDate": "2026-11-30T02:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T05:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 2.28805041313171,
+        "forecast_spatial_weight": 0.9095,
+        "met_forecast_time_utc": "2026-11-30T05:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.80948,
+          54.395492
+        ]
+      },
+      "properties": {
+        "StationName": "Fox Creek",
+        "ReadingDate": "2026-11-30T02:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T05:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.85532426834106,
+        "forecast_spatial_weight": 0.8367,
+        "met_forecast_time_utc": "2026-11-30T05:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.863622,
+          50.558872
+        ]
+      },
+      "properties": {
+        "StationName": "Brooks Meadowplace",
+        "ReadingDate": "2026-11-30T02:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T05:00:00+00:00",
+        "AQHI": 1.0,
+        "AQHI_forecast_3h": 1.2605254650116,
+        "forecast_spatial_weight": 0.9095,
+        "met_forecast_time_utc": "2026-11-30T05:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.086667,
+          55.752778
+        ]
+      },
+      "properties": {
+        "StationName": "Happy Valley",
+        "ReadingDate": "2026-11-30T02:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T05:00:00+00:00",
+        "AQHI": 2.0,
+        "AQHI_forecast_3h": 1.42637193202972,
+        "forecast_spatial_weight": 0.8367,
+        "met_forecast_time_utc": "2026-11-30T05:00:00+00:00",
+        "missing_feature_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.36797,
+          53.54801
+        ]
+      },
+      "properties": {
+        "StationName": "Edmonton East",
+        "ReadingDate": "2026-11-30T02:00:00+00:00",
+        "forecast_valid_time_utc": "2026-11-30T05:00:00+00:00",
+        "AQHI": 3.0,
+        "AQHI_forecast_3h": 2.63468050956726,
+        "forecast_spatial_weight": 0.9095,
+        "met_forecast_time_utc": "2026-11-30T05:00:00+00:00",
         "missing_feature_count": 0
       }
     }
