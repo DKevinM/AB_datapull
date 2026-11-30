@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T22:31:41+00:00",
+  "generated_utc": "2026-11-30T23:02:05+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 14.1,
-      "no2_ppb": 4.3,
+      "o3_ppb": 12.1,
+      "no2_ppb": 5.4,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 14 / NO2 4 ppb",
+      "how": "PurpleAir + regional O3 12 / NO2 5 ppb",
       "pm25": 0.8,
-      "pm25_3h": 1.1,
-      "reading_time_utc": "2026-11-30T22:30+00:00"
+      "pm25_3h": 1.0,
+      "reading_time_utc": "2026-11-30T23:00+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 9.7,
-      "no2_ppb": 5.1,
+      "o3_ppb": 14.1,
+      "no2_ppb": 3.7,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 10 / NO2 5 ppb",
-      "pm25": 7.4,
-      "pm25_3h": 7.7,
-      "reading_time_utc": "2026-11-30T22:30+00:00"
+      "how": "PurpleAir + regional O3 14 / NO2 4 ppb",
+      "pm25": 8.9,
+      "pm25_3h": 7.5,
+      "reading_time_utc": "2026-11-30T23:01+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 11.3,
-      "no2_ppb": 3.0,
+      "o3_ppb": 14.5,
+      "no2_ppb": 3.8,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 11 / NO2 3 ppb",
-      "pm25": 5.9,
-      "pm25_3h": 4.9,
-      "reading_time_utc": "2026-11-30T22:30+00:00"
+      "how": "PurpleAir + regional O3 14 / NO2 4 ppb",
+      "pm25": 5.8,
+      "pm25_3h": 5.1,
+      "reading_time_utc": "2026-11-30T23:01+00:00"
     }
   ]
 }
