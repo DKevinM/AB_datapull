@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-30T18:33:11+00:00",
+  "generated_utc": "2026-11-30T19:02:24+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 17.4,
-      "no2_ppb": 3.0,
+      "o3_ppb": 18.2,
+      "no2_ppb": 2.3,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 17 / NO2 3 ppb",
-      "pm25": 1.2,
-      "pm25_3h": 2.1,
-      "reading_time_utc": "2026-11-30T18:32+00:00"
+      "how": "PurpleAir + regional O3 18 / NO2 2 ppb",
+      "pm25": 1.1,
+      "pm25_3h": 2.2,
+      "reading_time_utc": "2026-11-30T19:00+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 1.2,
-      "no2_ppb": 5.8,
+      "o3_ppb": 1.7,
+      "no2_ppb": 5.9,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 1 / NO2 6 ppb",
-      "pm25": 8.3,
-      "pm25_3h": 8.1,
-      "reading_time_utc": "2026-11-30T18:31+00:00"
+      "how": "PurpleAir + regional O3 2 / NO2 6 ppb",
+      "pm25": 7.3,
+      "pm25_3h": 8.2,
+      "reading_time_utc": "2026-11-30T19:01+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 5.9,
-      "no2_ppb": 2.3,
+      "o3_ppb": 6.6,
+      "no2_ppb": 2.0,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 6 / NO2 2 ppb",
-      "pm25": 3.4,
-      "pm25_3h": 6.6,
-      "reading_time_utc": "2026-11-30T18:32+00:00"
+      "how": "PurpleAir + regional O3 7 / NO2 2 ppb",
+      "pm25": 2.9,
+      "pm25_3h": 6.2,
+      "reading_time_utc": "2026-11-30T19:01+00:00"
     }
   ]
 }
