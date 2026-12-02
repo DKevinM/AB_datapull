@@ -679,18 +679,16 @@ def build_mds_direct_result(station_name, mds_station_df, purple_df):
 
 def push_estimates_to_supabase(results):
     """
-    Feed estimated AQHI values into the same aqhi_data table the Cubist
-    forecast model reads (run_cubist_forecast.py, SUPABASE_TABLE=aqhi_data)
-    — so its lag features (AQHI_lag1..24) don't go NaN for a station just
-    because the official feed has a gap, without changing that model's code
-    at all: it already treats "AQHI" as "AQHI", estimated or not.
+    Store our PurpleAir-based estimates in aqhi_data under their OWN ParameterName,
+    "AQHI_pa_estimate" - never "AQHI", which means Alberta's published value everywhere else
+    (same reasoning as aqhi_failover's "AQHI_mds_failover").
 
-    Also writes a sentinel "AQHI_estimated"=1 row for the same
-    (StationName, ReadingDate) so a training pipeline can exclude these —
-    deliberately no schema change (direct DB access from this box is
-    unreachable: Supabase's db.*.supabase.co host is IPv6-only and this
-    box has no IPv6 route), just an additive row using the same long-format
-    schema fetch_push.py already writes.
+    Until 2026-12-02 these went in as "AQHI" plus a sentinel "AQHI_estimated"=1 row, so the
+    Cubist forecast's lag features would not go NaN. Audit that day: the forecast skips every
+    station without its own PM2.5/NO2/O3, so it gained ~0.6% of station-hours, while every other
+    reader (the eAQHI paper, year pages, the failover's outage detector) took our numbers for
+    Alberta's - Carrot Creek, which has no PM2.5 analyzer, was scored against itself. History was
+    moved by scripts/migrate_eaqhi_estimates_20261202.py.
     """
     url = os.environ.get("SUPABASE_URL")
     key = os.environ.get("SUPABASE_SERVICE_KEY")
@@ -703,8 +701,7 @@ def push_estimates_to_supabase(results):
         if r.get("AQHI") is None or r.get("mds_only_station"):
             continue
         reading_date = pd.Timestamp(r["timestamp_utc"]).floor("h").isoformat().replace("+00:00", "Z")
-        records.append({"StationName": r["station"], "ParameterName": "AQHI", "ReadingDate": reading_date, "Value": r["AQHI"]})
-        records.append({"StationName": r["station"], "ParameterName": "AQHI_estimated", "ReadingDate": reading_date, "Value": 1})
+        records.append({"StationName": r["station"], "ParameterName": "AQHI_pa_estimate", "ReadingDate": reading_date, "Value": r["AQHI"]})
 
     if not records:
         return
@@ -721,7 +718,7 @@ def push_estimates_to_supabase(results):
     if resp.status_code >= 400:
         print(f"Supabase push failed (status {resp.status_code}): {resp.text}")
     else:
-        print(f"Pushed {len(records)} estimated AQHI/flag rows to Supabase for {len(results)} stations.")
+        print(f"Pushed {len(records)} AQHI_pa_estimate rows to Supabase for {len(results)} stations.")
 
 
 def main():
