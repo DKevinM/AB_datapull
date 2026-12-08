@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-08T18:31:52+00:00",
+  "generated_utc": "2026-12-08T19:02:30+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 27.4,
-      "no2_ppb": 3.2,
+      "o3_ppb": 29.3,
+      "no2_ppb": 2.2,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 27 / NO2 3 ppb",
-      "pm25": 2.1,
-      "pm25_3h": 2.1,
-      "reading_time_utc": "2026-12-08T18:31+00:00"
+      "how": "PurpleAir + regional O3 29 / NO2 2 ppb",
+      "pm25": 3.3,
+      "pm25_3h": 2.2,
+      "reading_time_utc": "2026-12-08T19:01+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 27.0,
-      "no2_ppb": 5.3,
+      "o3_ppb": 29.7,
+      "no2_ppb": 3.6,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 27 / NO2 5 ppb",
-      "pm25": 2.9,
-      "pm25_3h": 2.8,
-      "reading_time_utc": "2026-12-08T18:30+00:00"
+      "how": "PurpleAir + regional O3 30 / NO2 4 ppb",
+      "pm25": 2.6,
+      "pm25_3h": 2.7,
+      "reading_time_utc": "2026-12-08T19:01+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 25.7,
-      "no2_ppb": 5.3,
+      "o3_ppb": 30.5,
+      "no2_ppb": 3.4,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 26 / NO2 5 ppb",
+      "how": "PurpleAir + regional O3 30 / NO2 3 ppb",
       "pm25": 0.0,
-      "pm25_3h": 0.7,
-      "reading_time_utc": "2026-12-08T18:29+00:00"
+      "pm25_3h": 0.5,
+      "reading_time_utc": "2026-12-08T19:01+00:00"
     }
   ]
 }
