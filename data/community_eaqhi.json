@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T11:31:42+00:00",
+  "generated_utc": "2026-12-12T12:02:31+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 20.0,
-      "no2_ppb": 6.3,
+      "o3_ppb": 18.8,
+      "no2_ppb": 7.3,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 20 / NO2 6 ppb",
-      "pm25": 1.1,
-      "pm25_3h": 1.1,
-      "reading_time_utc": "2026-12-12T11:30+00:00"
+      "how": "PurpleAir + regional O3 19 / NO2 7 ppb",
+      "pm25": 1.0,
+      "pm25_3h": 1.2,
+      "reading_time_utc": "2026-12-12T12:00+00:00"
     },
     {
       "name": "Barrhead",
@@ -39,22 +39,21 @@
         249951
       ],
       "sensors_used": [
-        197345,
         249951
       ],
       "eaqhi": 2,
-      "warning": null,
+      "warning": "its 2 sensors disagree (35 vs 0) - using the lower (249951); check the other one",
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 34.7,
-      "no2_ppb": 1.1,
+      "o3_ppb": 34.2,
+      "no2_ppb": 1.2,
       "formula": 2,
-      "pm_only": 2,
+      "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 35 / NO2 1 ppb",
-      "pm25": 12.3,
-      "pm25_3h": 5.8,
-      "reading_time_utc": "2026-12-12T11:30+00:00"
+      "how": "PurpleAir + regional O3 34 / NO2 1 ppb",
+      "pm25": 0.0,
+      "pm25_3h": 0.3,
+      "reading_time_utc": "2026-12-12T12:00+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +76,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 34.7,
-      "no2_ppb": 0.9,
+      "o3_ppb": 34.8,
+      "no2_ppb": 1.0,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
       "how": "PurpleAir + regional O3 35 / NO2 1 ppb",
       "pm25": 0.8,
-      "pm25_3h": 0.3,
-      "reading_time_utc": "2026-12-12T11:30+00:00"
+      "pm25_3h": 0.4,
+      "reading_time_utc": "2026-12-12T12:00+00:00"
     }
   ]
 }
