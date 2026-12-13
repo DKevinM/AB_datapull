@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T23:30:11+00:00",
+  "generated_utc": "2026-12-13T00:03:04+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 24.9,
-      "no2_ppb": 4.4,
+      "o3_ppb": 31.4,
+      "no2_ppb": 2.4,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 25 / NO2 4 ppb",
-      "pm25": 0.7,
-      "pm25_3h": 1.1,
-      "reading_time_utc": "2026-12-12T23:28+00:00"
+      "how": "PurpleAir + regional O3 31 / NO2 2 ppb",
+      "pm25": 2.4,
+      "pm25_3h": 1.2,
+      "reading_time_utc": "2026-12-13T00:02+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 22.3,
-      "no2_ppb": 2.4,
+      "o3_ppb": 22.8,
+      "no2_ppb": 2.5,
       "formula": 2,
-      "pm_only": 2,
+      "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 22 / NO2 2 ppb",
-      "pm25": 10.3,
-      "pm25_3h": 12.6,
-      "reading_time_utc": "2026-12-12T23:29+00:00"
+      "how": "PurpleAir + regional O3 23 / NO2 2 ppb",
+      "pm25": 9.1,
+      "pm25_3h": 10.8,
+      "reading_time_utc": "2026-12-13T00:01+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 23.2,
-      "no2_ppb": 2.9,
+      "o3_ppb": 24.4,
+      "no2_ppb": 3.2,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 23 / NO2 3 ppb",
-      "pm25": 3.7,
+      "how": "PurpleAir + regional O3 24 / NO2 3 ppb",
+      "pm25": 5.0,
       "pm25_3h": 4.2,
-      "reading_time_utc": "2026-12-12T23:29+00:00"
+      "reading_time_utc": "2026-12-13T00:02+00:00"
     }
   ]
 }
