@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T01:30:13+00:00",
+  "generated_utc": "2026-12-17T02:03:37+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 35.7,
-      "no2_ppb": 3.2,
+      "o3_ppb": 34.0,
+      "no2_ppb": 3.8,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 36 / NO2 3 ppb",
-      "pm25": 2.5,
-      "pm25_3h": 1.4,
-      "reading_time_utc": "2026-12-17T01:29+00:00"
+      "how": "PurpleAir + regional O3 34 / NO2 4 ppb",
+      "pm25": 5.5,
+      "pm25_3h": 2.1,
+      "reading_time_utc": "2026-12-17T02:02+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 25.5,
-      "no2_ppb": 5.1,
+      "o3_ppb": 25.3,
+      "no2_ppb": 4.9,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 26 / NO2 5 ppb",
-      "pm25": 7.9,
-      "pm25_3h": 7.2,
-      "reading_time_utc": "2026-12-17T01:29+00:00"
+      "how": "PurpleAir + regional O3 25 / NO2 5 ppb",
+      "pm25": 7.7,
+      "pm25_3h": 7.1,
+      "reading_time_utc": "2026-12-17T02:01+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 30.6,
-      "no2_ppb": 4.7,
+      "o3_ppb": 31.9,
+      "no2_ppb": 4.1,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 31 / NO2 5 ppb",
-      "pm25": 3.9,
+      "how": "PurpleAir + regional O3 32 / NO2 4 ppb",
+      "pm25": 3.6,
       "pm25_3h": 2.7,
-      "reading_time_utc": "2026-12-17T01:30+00:00"
+      "reading_time_utc": "2026-12-17T02:02+00:00"
     }
   ]
 }
