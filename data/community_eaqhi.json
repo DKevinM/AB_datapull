@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T09:30:13+00:00",
+  "generated_utc": "2026-12-17T10:02:44+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 23.5,
-      "no2_ppb": 7.3,
+      "o3_ppb": 21.1,
+      "no2_ppb": 8.1,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 24 / NO2 7 ppb",
+      "how": "PurpleAir + regional O3 21 / NO2 8 ppb",
       "pm25": 0.0,
-      "pm25_3h": 0.4,
-      "reading_time_utc": "2026-12-17T09:28+00:00"
+      "pm25_3h": 0.2,
+      "reading_time_utc": "2026-12-17T10:01+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 13.4,
-      "no2_ppb": 22.9,
+      "o3_ppb": 21.2,
+      "no2_ppb": 14.0,
       "formula": 3,
-      "pm_only": 2,
+      "pm_only": 3,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 13 / NO2 23 ppb",
-      "pm25": 19.6,
-      "pm25_3h": 14.0,
-      "reading_time_utc": "2026-12-17T09:29+00:00"
+      "how": "PurpleAir + regional O3 21 / NO2 14 ppb",
+      "pm25": 26.0,
+      "pm25_3h": 16.0,
+      "reading_time_utc": "2026-12-17T10:02+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 19.0,
-      "no2_ppb": 9.1,
+      "o3_ppb": 18.4,
+      "no2_ppb": 8.7,
       "formula": 2,
-      "pm_only": 3,
+      "pm_only": 2,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 19 / NO2 9 ppb",
-      "pm25": 21.5,
-      "pm25_3h": 7.6,
-      "reading_time_utc": "2026-12-17T09:29+00:00"
+      "how": "PurpleAir + regional O3 18 / NO2 9 ppb",
+      "pm25": 13.3,
+      "pm25_3h": 9.5,
+      "reading_time_utc": "2026-12-17T10:02+00:00"
     }
   ]
 }
