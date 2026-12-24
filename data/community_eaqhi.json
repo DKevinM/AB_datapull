@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-24T21:31:45+00:00",
+  "generated_utc": "2026-12-24T22:00:10+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -18,15 +18,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 13.4,
-      "no2_ppb": 11.0,
+      "o3_ppb": 14.3,
+      "no2_ppb": 11.4,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 13 / NO2 11 ppb",
-      "pm25": 0.3,
+      "how": "PurpleAir + regional O3 14 / NO2 11 ppb",
+      "pm25": 0.2,
       "pm25_3h": 0.2,
-      "reading_time_utc": "2026-12-24T21:30+00:00"
+      "reading_time_utc": "2026-12-24T21:58+00:00"
     },
     {
       "name": "Barrhead",
@@ -45,15 +45,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 18.3,
-      "no2_ppb": 10.2,
+      "o3_ppb": 18.7,
+      "no2_ppb": 9.7,
       "formula": 3,
       "pm_only": 4,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 18 / NO2 10 ppb",
-      "pm25": 39.2,
-      "pm25_3h": 23.6,
-      "reading_time_utc": "2026-12-24T21:29+00:00"
+      "how": "PurpleAir + regional O3 19 / NO2 10 ppb",
+      "pm25": 37.3,
+      "pm25_3h": 26.9,
+      "reading_time_utc": "2026-12-24T21:59+00:00"
     },
     {
       "name": "Pembina",
@@ -72,19 +72,19 @@
         166965,
         249949
       ],
-      "eaqhi": 3,
+      "eaqhi": 2,
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 12.2,
-      "no2_ppb": 9.0,
-      "formula": 3,
+      "o3_ppb": 12.8,
+      "no2_ppb": 8.1,
+      "formula": 2,
       "pm_only": 3,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 12 / NO2 9 ppb",
-      "pm25": 23.3,
-      "pm25_3h": 25.7,
-      "reading_time_utc": "2026-12-24T21:30+00:00"
+      "how": "PurpleAir + regional O3 13 / NO2 8 ppb",
+      "pm25": 27.3,
+      "pm25_3h": 24.4,
+      "reading_time_utc": "2026-12-24T21:59+00:00"
     }
   ]
 }
