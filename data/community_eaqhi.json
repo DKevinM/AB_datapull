@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T01:02:33+00:00",
+  "generated_utc": "2026-12-25T01:31:38+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -12,6 +12,7 @@
         156679
       ],
       "sensors_used": [
+        91675,
         156679
       ],
       "eaqhi": 2,
@@ -24,9 +25,9 @@
       "pm_only": 1,
       "set_by_local_pm": false,
       "how": "PurpleAir + regional O3 20 / NO2 10 ppb",
-      "pm25": 0.7,
-      "pm25_3h": 0.7,
-      "reading_time_utc": "2026-12-25T01:00+00:00"
+      "pm25": 1.6,
+      "pm25_3h": 1.2,
+      "reading_time_utc": "2026-12-25T01:30+00:00"
     },
     {
       "name": "Barrhead",
@@ -51,9 +52,9 @@
       "pm_only": 5,
       "set_by_local_pm": false,
       "how": "PurpleAir + regional O3 15 / NO2 7 ppb",
-      "pm25": 40.8,
+      "pm25": 40.2,
       "pm25_3h": 36.2,
-      "reading_time_utc": "2026-12-25T01:01+00:00"
+      "reading_time_utc": "2026-12-25T01:31+00:00"
     },
     {
       "name": "Pembina",
@@ -84,7 +85,7 @@
       "how": "PurpleAir + regional O3 22 / NO2 4 ppb",
       "pm25": 32.5,
       "pm25_3h": 28.6,
-      "reading_time_utc": "2026-12-25T01:02+00:00"
+      "reading_time_utc": "2026-12-25T01:31+00:00"
     }
   ]
 }
