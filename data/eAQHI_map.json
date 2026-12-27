@@ -6,7 +6,7 @@
     "AQHI": 2,
     "AQHI_type": "estimated",
     "pm25_source": "PurpleAir",
-    "pm25_est": 0.15,
+    "pm25_est": 0.19,
     "o3_3h": 28.7,
     "no2_3h": 2.0,
     "timestamp_utc": "2026-12-27T14:00:00+00:00",
@@ -16,7 +16,7 @@
         "sensor_index": 223771,
         "name": "WCAS_Breton",
         "distance_km": 0.006670677929748395,
-        "pm_corr": 0.1532033426
+        "pm_corr": 0.1915041783
       }
     ]
   },
@@ -27,7 +27,7 @@
     "AQHI": 2,
     "AQHI_type": "estimated",
     "pm25_source": "PurpleAir",
-    "pm25_est": 3.26,
+    "pm25_est": 3.11,
     "o3_3h": 20.3,
     "no2_3h": 5.3,
     "timestamp_utc": "2026-12-27T14:00:00+00:00",
@@ -37,19 +37,19 @@
         "sensor_index": 79495,
         "name": "WCAS_CarrotCreek",
         "distance_km": 0.18366817097794014,
-        "pm_corr": 2.8629032258
+        "pm_corr": 2.0161290323
       },
       {
         "sensor_index": 296007,
         "name": "WCAS_Peers",
         "distance_km": 9.53338382316543,
-        "pm_corr": 5.0707840697
+        "pm_corr": 20.311550152
       },
       {
         "sensor_index": 295465,
         "name": "WCAS_FulhamSchool",
         "distance_km": 19.714153714643594,
-        "pm_corr": 15.1959847036
+        "pm_corr": 10.742632284
       }
     ]
   },
@@ -63,7 +63,7 @@
     "pm25_est": 0.0,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.061098+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.614629+00:00",
     "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
@@ -97,7 +97,7 @@
     "pm25_est": 0.01,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.050047+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.604306+00:00",
     "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
@@ -116,7 +116,7 @@
         "sensor_index": 57797,
         "name": "Douglasdale",
         "distance_km": 2.625866627502361,
-        "pm_corr": 0.0431034483
+        "pm_corr": 0.0428529924
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -128,35 +128,29 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 6.02,
+    "pm25_est": 5.98,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.067015+00:00",
-    "purpleair_sensor_count": 4,
+    "timestamp_utc": "2026-12-27T15:02:11.620517+00:00",
+    "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
         "sensor_index": 172951,
         "name": "Goldstick Park",
         "distance_km": 2.1137463525439864,
-        "pm_corr": 7.5721153846
+        "pm_corr": 6.2680288462
       },
       {
         "sensor_index": 277939,
         "name": "Goldbar",
         "distance_km": 2.427827848296649,
-        "pm_corr": 7.3840206186
-      },
-      {
-        "sensor_index": 123395,
-        "name": "ACA_Belmont",
-        "distance_km": 3.0599867876304265,
-        "pm_corr": 2.2036168788
+        "pm_corr": 6.0132311978
       },
       {
         "sensor_index": 24513,
         "name": "AQSU-D341",
         "distance_km": 4.630883683158629,
-        "pm_corr": 5.8238446082
+        "pm_corr": 5.2729403885
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -168,23 +162,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 3.26,
+    "pm25_est": 2.77,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.054852+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.609035+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 101383,
         "name": "LICA - Lac La Biche",
         "distance_km": 1.671585581145567,
-        "pm_corr": 3.9819587629
+        "pm_corr": 3.4407216495
       },
       {
         "sensor_index": 309766,
         "name": "Alberta Parks - Lakeland",
         "distance_km": 5.137997684866026,
-        "pm_corr": 1.0401698236
+        "pm_corr": 0.7201175702
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -196,17 +190,45 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 0.0,
+    "pm25_est": 0.05,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.043835+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.598014+00:00",
     "purpleair_sensor_count": 1,
     "purpleair_sensors": [
       {
         "sensor_index": 4327,
         "name": "Didsbury",
         "distance_km": 14.008578000524988,
-        "pm_corr": 0.0
+        "pm_corr": 0.0453367876
+      }
+    ],
+    "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
+  },
+  {
+    "station": "O\u2019Morrow Station 1",
+    "lat": 54.903682,
+    "lon": -112.843349,
+    "AQHI": 1,
+    "AQHI_type": "estimated_pm25_only",
+    "pm25_source": "PurpleAir",
+    "pm25_est": 0.2,
+    "o3_3h": null,
+    "no2_3h": null,
+    "timestamp_utc": "2026-12-27T15:02:11.656314+00:00",
+    "purpleair_sensor_count": 2,
+    "purpleair_sensors": [
+      {
+        "sensor_index": 223767,
+        "name": "ACA_O\u2019Morrow",
+        "distance_km": 0.004749700968738993,
+        "pm_corr": 0.1470588235
+      },
+      {
+        "sensor_index": 79371,
+        "name": "ACA_Poachers Landing",
+        "distance_km": 4.988035494712158,
+        "pm_corr": 0.7432922408
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -218,23 +240,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 2.06,
+    "pm25_est": 2.34,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.095357+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.649784+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 33111,
         "name": "PRAMP - Three Creeks",
         "distance_km": 9.629113412928339,
-        "pm_corr": 0.7904689864
+        "pm_corr": 0.5389561271
       },
       {
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 9.692509810984633,
-        "pm_corr": 3.3294392523
+        "pm_corr": 4.1529163469
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -249,20 +271,20 @@
     "pm25_est": 0.69,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.099575+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.660546+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 79371,
         "name": "ACA_Poachers Landing",
         "distance_km": 0.004930675992396872,
-        "pm_corr": 0.7510729614
+        "pm_corr": 0.7432922408
       },
       {
         "sensor_index": 223767,
         "name": "ACA_O\u2019Morrow",
         "distance_km": 4.985152657784274,
-        "pm_corr": 0.1090604027
+        "pm_corr": 0.1470588235
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -274,23 +296,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 3.56,
+    "pm25_est": 7.09,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.073969+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.628324+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 307172,
         "name": "PRAMP-Reno",
         "distance_km": 5.507504102832282,
-        "pm_corr": 4.2041631623
+        "pm_corr": 8.6214953271
       },
       {
         "sensor_index": 33137,
         "name": "PRAMP - Nampa",
         "distance_km": 19.63110909615097,
-        "pm_corr": 1.25
+        "pm_corr": 1.6176470588
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -305,7 +327,7 @@
     "pm25_est": 0.01,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.039214+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.593305+00:00",
     "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
@@ -318,7 +340,7 @@
         "sensor_index": 57797,
         "name": "Douglasdale",
         "distance_km": 1.9183606563029703,
-        "pm_corr": 0.0431034483
+        "pm_corr": 0.0428529924
       },
       {
         "sensor_index": 310819,
@@ -336,23 +358,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 2.05,
+    "pm25_est": 2.33,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.078732+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.632949+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 33111,
         "name": "PRAMP - Three Creeks",
         "distance_km": 10.95201901010693,
-        "pm_corr": 0.7904689864
+        "pm_corr": 0.5389561271
       },
       {
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 11.199228130755758,
-        "pm_corr": 3.3294392523
+        "pm_corr": 4.1529163469
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -364,23 +386,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 2.19,
+    "pm25_est": 2.54,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-27T14:31:42.083360+00:00",
+    "timestamp_utc": "2026-12-27T15:02:11.637252+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 1.1843490407390616,
-        "pm_corr": 3.3294392523
+        "pm_corr": 4.1529163469
       },
       {
         "sensor_index": 33111,
         "name": "PRAMP - Three Creeks",
         "distance_km": 1.4625864311454575,
-        "pm_corr": 0.7904689864
+        "pm_corr": 0.5389561271
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
