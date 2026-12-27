@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-27T13:31:44+00:00",
+  "generated_utc": "2026-12-27T14:02:45+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 36.1,
-      "no2_ppb": 2.6,
+      "o3_ppb": 38.2,
+      "no2_ppb": 1.5,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 36 / NO2 3 ppb",
+      "how": "PurpleAir + regional O3 38 / NO2 2 ppb",
       "pm25": 0.0,
-      "pm25_3h": 0.1,
-      "reading_time_utc": "2026-12-27T13:31+00:00"
+      "pm25_3h": 0.0,
+      "reading_time_utc": "2026-12-27T14:01+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 16.9,
-      "no2_ppb": 5.1,
+      "o3_ppb": 15.1,
+      "no2_ppb": 6.7,
       "formula": 2,
       "pm_only": 2,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 17 / NO2 5 ppb",
-      "pm25": 11.1,
-      "pm25_3h": 11.5,
-      "reading_time_utc": "2026-12-27T13:31+00:00"
+      "how": "PurpleAir + regional O3 15 / NO2 7 ppb",
+      "pm25": 13.2,
+      "pm25_3h": 11.6,
+      "reading_time_utc": "2026-12-27T14:02+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 13.6,
-      "no2_ppb": 8.3,
+      "o3_ppb": 15.5,
+      "no2_ppb": 7.0,
       "formula": 3,
       "pm_only": 3,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 14 / NO2 8 ppb",
-      "pm25": 28.5,
-      "pm25_3h": 26.9,
-      "reading_time_utc": "2026-12-27T13:31+00:00"
+      "how": "PurpleAir + regional O3 16 / NO2 7 ppb",
+      "pm25": 21.0,
+      "pm25_3h": 27.6,
+      "reading_time_utc": "2026-12-27T14:01+00:00"
     }
   ]
 }
