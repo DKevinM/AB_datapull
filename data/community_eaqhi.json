@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-29T17:30:10+00:00",
+  "generated_utc": "2026-12-29T18:00:54+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 25.7,
-      "no2_ppb": 6.0,
+      "o3_ppb": 22.8,
+      "no2_ppb": 6.5,
       "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 26 / NO2 6 ppb",
-      "pm25": 0.2,
-      "pm25_3h": 0.0,
-      "reading_time_utc": "2026-12-29T17:27+00:00"
+      "how": "PurpleAir + regional O3 23 / NO2 6 ppb",
+      "pm25": 0.3,
+      "pm25_3h": 0.1,
+      "reading_time_utc": "2026-12-29T17:59+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 3.6,
-      "no2_ppb": 8.1,
+      "o3_ppb": 3.4,
+      "no2_ppb": 8.3,
       "formula": 2,
       "pm_only": 3,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 4 / NO2 8 ppb",
-      "pm25": 22.7,
-      "pm25_3h": 19.6,
-      "reading_time_utc": "2026-12-29T17:29+00:00"
+      "how": "PurpleAir + regional O3 3 / NO2 8 ppb",
+      "pm25": 25.5,
+      "pm25_3h": 21.2,
+      "reading_time_utc": "2026-12-29T18:00+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 16.7,
-      "no2_ppb": 4.5,
+      "o3_ppb": 17.8,
+      "no2_ppb": 3.5,
       "formula": 2,
       "pm_only": 3,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 17 / NO2 4 ppb",
-      "pm25": 22.4,
-      "pm25_3h": 24.0,
-      "reading_time_utc": "2026-12-29T17:29+00:00"
+      "how": "PurpleAir + regional O3 18 / NO2 4 ppb",
+      "pm25": 24.2,
+      "pm25_3h": 25.2,
+      "reading_time_utc": "2026-12-29T18:00+00:00"
     }
   ]
 }
