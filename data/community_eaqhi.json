@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T21:30:10+00:00",
+  "generated_utc": "2026-12-30T22:02:42+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 10.0,
-      "no2_ppb": 10.5,
+      "o3_ppb": 11.8,
+      "no2_ppb": 9.8,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 10 / NO2 10 ppb",
-      "pm25": 0.9,
-      "pm25_3h": 0.6,
-      "reading_time_utc": "2026-12-30T21:28+00:00"
+      "how": "PurpleAir + regional O3 12 / NO2 10 ppb",
+      "pm25": 1.8,
+      "pm25_3h": 0.7,
+      "reading_time_utc": "2026-12-30T22:02+00:00"
     },
     {
       "name": "Barrhead",
@@ -47,14 +47,14 @@
       "status": "ok",
       "method": "regional_gas",
       "o3_ppb": 0.0,
-      "no2_ppb": 9.0,
+      "no2_ppb": 8.1,
       "formula": 2,
       "pm_only": 3,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 0 / NO2 9 ppb",
-      "pm25": 22.1,
-      "pm25_3h": 27.1,
-      "reading_time_utc": "2026-12-30T21:29+00:00"
+      "how": "PurpleAir + regional O3 0 / NO2 8 ppb",
+      "pm25": 22.6,
+      "pm25_3h": 25.5,
+      "reading_time_utc": "2026-12-30T22:01+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 1.9,
-      "no2_ppb": 10.7,
+      "o3_ppb": 3.2,
+      "no2_ppb": 8.7,
       "formula": 4,
       "pm_only": 5,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 2 / NO2 11 ppb",
-      "pm25": 46.4,
-      "pm25_3h": 59.6,
-      "reading_time_utc": "2026-12-30T21:29+00:00"
+      "how": "PurpleAir + regional O3 3 / NO2 9 ppb",
+      "pm25": 45.1,
+      "pm25_3h": 55.7,
+      "reading_time_utc": "2026-12-30T22:02+00:00"
     }
   ]
 }
