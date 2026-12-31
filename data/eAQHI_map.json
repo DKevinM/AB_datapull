@@ -6,7 +6,7 @@
     "AQHI": 3,
     "AQHI_type": "estimated",
     "pm25_source": "PurpleAir",
-    "pm25_est": 23.96,
+    "pm25_est": 23.0,
     "o3_3h": 3.0,
     "no2_3h": 16.7,
     "timestamp_utc": "2026-12-31T03:00:00+00:00",
@@ -16,7 +16,7 @@
         "sensor_index": 223771,
         "name": "WCAS_Breton",
         "distance_km": 0.006670677929748395,
-        "pm_corr": 23.9591327705
+        "pm_corr": 23.0007674597
       }
     ]
   },
@@ -24,10 +24,10 @@
     "station": "Carrot Creek",
     "lat": 53.621062,
     "lon": -115.869155,
-    "AQHI": 5,
+    "AQHI": 6,
     "AQHI_type": "estimated",
     "pm25_source": "PurpleAir",
-    "pm25_est": 68.26,
+    "pm25_est": 98.44,
     "o3_3h": 1.7,
     "no2_3h": 16.3,
     "timestamp_utc": "2026-12-31T03:00:00+00:00",
@@ -37,19 +37,19 @@
         "sensor_index": 79495,
         "name": "WCAS_CarrotCreek",
         "distance_km": 0.18366817097794014,
-        "pm_corr": 70.2822580645
+        "pm_corr": 102.8225806452
       },
       {
         "sensor_index": 296007,
         "name": "WCAS_Peers",
         "distance_km": 9.53338382316543,
-        "pm_corr": 39.1663945134
+        "pm_corr": 38.75
       },
       {
         "sensor_index": 295465,
         "name": "WCAS_FulhamSchool",
         "distance_km": 19.714153714643594,
-        "pm_corr": 48.5153493296
+        "pm_corr": 49.24311095
       }
     ]
   },
@@ -60,23 +60,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 2.85,
+    "pm25_est": 5.75,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.442491+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.431635+00:00",
     "purpleair_sensor_count": 4,
     "purpleair_sensors": [
       {
         "sensor_index": 104952,
         "name": "Cochrane",
         "distance_km": 3.2673897140621357,
-        "pm_corr": 1.8010075567
+        "pm_corr": 4.9569789675
       },
       {
         "sensor_index": 298063,
         "name": "Fireside",
         "distance_km": 6.01460172946792,
-        "pm_corr": 5.5167173252
+        "pm_corr": 8.9603365385
       },
       {
         "sensor_index": 126359,
@@ -88,7 +88,7 @@
         "sensor_index": 319964,
         "name": "edd8",
         "distance_km": 18.15920568145157,
-        "pm_corr": 4.0931989924
+        "pm_corr": 7.4760994264
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -100,35 +100,29 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 15.52,
+    "pm25_est": 16.31,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.429544+00:00",
-    "purpleair_sensor_count": 4,
+    "timestamp_utc": "2026-12-31T04:33:39.417455+00:00",
+    "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
         "sensor_index": 310819,
         "name": "Research Centre",
         "distance_km": 1.0663183878389753,
-        "pm_corr": 19.2338709677
-      },
-      {
-        "sensor_index": 101047,
-        "name": "PA-1025",
-        "distance_km": 1.834474840070262,
-        "pm_corr": 1.3028541226
+        "pm_corr": 15.2016129032
       },
       {
         "sensor_index": 320322,
         "name": "Riverbend Community Centre",
         "distance_km": 1.9030541187059422,
-        "pm_corr": 16.7857142857
+        "pm_corr": 13.9222730242
       },
       {
         "sensor_index": 57797,
         "name": "Douglasdale",
         "distance_km": 2.625866627502361,
-        "pm_corr": 24.9618096357
+        "pm_corr": 22.3529411765
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -140,35 +134,29 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 17.23,
+    "pm25_est": 15.59,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.414842+00:00",
-    "purpleair_sensor_count": 4,
+    "timestamp_utc": "2026-12-31T04:33:39.404267+00:00",
+    "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
         "sensor_index": 310819,
         "name": "Research Centre",
         "distance_km": 0.48559534096939816,
-        "pm_corr": 19.2338709677
+        "pm_corr": 15.2016129032
       },
       {
         "sensor_index": 320322,
         "name": "Riverbend Community Centre",
         "distance_km": 1.2982022892036171,
-        "pm_corr": 16.7857142857
-      },
-      {
-        "sensor_index": 101047,
-        "name": "PA-1025",
-        "distance_km": 2.6570798442838464,
-        "pm_corr": 1.3028541226
+        "pm_corr": 13.9222730242
       },
       {
         "sensor_index": 57797,
         "name": "Douglasdale",
         "distance_km": 3.3037034302282264,
-        "pm_corr": 24.9618096357
+        "pm_corr": 22.3529411765
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -180,29 +168,29 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 17.45,
+    "pm25_est": 17.82,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.449603+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.438365+00:00",
     "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
         "sensor_index": 172951,
         "name": "Goldstick Park",
         "distance_km": 2.1137463525439864,
-        "pm_corr": 18.6753266957
+        "pm_corr": 18.3245697897
       },
       {
         "sensor_index": 277939,
         "name": "Goldbar",
         "distance_km": 2.427827848296649,
-        "pm_corr": 16.2132352941
+        "pm_corr": 16.9852941176
       },
       {
         "sensor_index": 24513,
         "name": "AQSU-D341",
         "distance_km": 4.630883683158629,
-        "pm_corr": 17.107445307
+        "pm_corr": 18.3212773465
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -214,23 +202,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 4.28,
+    "pm25_est": 4.5,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.435646+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.424462+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 101383,
         "name": "LICA - Lac La Biche",
         "distance_km": 1.671585581145567,
-        "pm_corr": 3.5415271266
+        "pm_corr": 3.7059023066
       },
       {
         "sensor_index": 309766,
         "name": "Alberta Parks - Lakeland",
         "distance_km": 5.137997684866026,
-        "pm_corr": 6.5415869981
+        "pm_corr": 6.9611365121
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -242,17 +230,17 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 3.66,
+    "pm25_est": 3.08,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.420546+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.410181+00:00",
     "purpleair_sensor_count": 1,
     "purpleair_sensors": [
       {
         "sensor_index": 4327,
         "name": "Didsbury",
         "distance_km": 14.008578000524988,
-        "pm_corr": 3.6637931034
+        "pm_corr": 3.0777430358
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -264,23 +252,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 4.78,
+    "pm25_est": 4.56,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.491354+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.475710+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 33111,
         "name": "PRAMP - Three Creeks",
         "distance_km": 9.629113412928339,
-        "pm_corr": 2.4720357942
+        "pm_corr": 2.3863636364
       },
       {
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 9.692509810984633,
-        "pm_corr": 7.0935207824
+        "pm_corr": 6.7549668874
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -292,23 +280,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 8.26,
+    "pm25_est": 7.75,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.499226+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.480224+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 79371,
         "name": "ACA_Poachers Landing",
         "distance_km": 0.004930675992396872,
-        "pm_corr": 8.5897927859
+        "pm_corr": 7.9977628635
       },
       {
         "sensor_index": 223767,
         "name": "ACA_O\u2019Morrow",
         "distance_km": 4.985152657784274,
-        "pm_corr": 4.9799357945
+        "pm_corr": 5.3260869565
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -320,23 +308,23 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 13.25,
+    "pm25_est": 13.82,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.459212+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.447398+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 307172,
         "name": "PRAMP-Reno",
         "distance_km": 5.507504102832282,
-        "pm_corr": 14.0205295472
+        "pm_corr": 14.8076923077
       },
       {
         "sensor_index": 33137,
         "name": "PRAMP - Nampa",
         "distance_km": 19.63110909615097,
-        "pm_corr": 10.5150214592
+        "pm_corr": 10.3175723359
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -348,35 +336,29 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 11.57,
+    "pm25_est": 17.78,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.407015+00:00",
-    "purpleair_sensor_count": 4,
+    "timestamp_utc": "2026-12-31T04:33:39.395777+00:00",
+    "purpleair_sensor_count": 3,
     "purpleair_sensors": [
-      {
-        "sensor_index": 101047,
-        "name": "PA-1025",
-        "distance_km": 0.8539113252953959,
-        "pm_corr": 1.3028541226
-      },
       {
         "sensor_index": 57797,
         "name": "Douglasdale",
         "distance_km": 1.9183606563029703,
-        "pm_corr": 24.9618096357
+        "pm_corr": 22.3529411765
       },
       {
         "sensor_index": 310819,
         "name": "Research Centre",
         "distance_km": 2.307643933408288,
-        "pm_corr": 19.2338709677
+        "pm_corr": 15.2016129032
       },
       {
         "sensor_index": 320322,
         "name": "Riverbend Community Centre",
         "distance_km": 3.0460482879676105,
-        "pm_corr": 16.7857142857
+        "pm_corr": 13.9222730242
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -388,23 +370,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 4.76,
+    "pm25_est": 4.55,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.465095+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.454947+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 33111,
         "name": "PRAMP - Three Creeks",
         "distance_km": 10.95201901010693,
-        "pm_corr": 2.4720357942
+        "pm_corr": 2.3863636364
       },
       {
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 11.199228130755758,
-        "pm_corr": 7.0935207824
+        "pm_corr": 6.7549668874
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -416,23 +398,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 5.03,
+    "pm25_est": 4.8,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2026-12-31T04:00:06.471053+00:00",
+    "timestamp_utc": "2026-12-31T04:33:39.462411+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 1.1843490407390616,
-        "pm_corr": 7.0935207824
+        "pm_corr": 6.7549668874
       },
       {
         "sensor_index": 33111,
         "name": "PRAMP - Three Creeks",
         "distance_km": 1.4625864311454575,
-        "pm_corr": 2.4720357942
+        "pm_corr": 2.3863636364
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
