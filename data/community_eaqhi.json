@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-31T21:31:59+00:00",
+  "generated_utc": "2026-12-31T22:00:11+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -19,15 +19,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 0.9,
-      "no2_ppb": 11.0,
+      "o3_ppb": 2.8,
+      "no2_ppb": 9.9,
       "formula": 1,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 1 / NO2 11 ppb",
-      "pm25": 1.9,
-      "pm25_3h": 0.9,
-      "reading_time_utc": "2026-12-31T21:30+00:00"
+      "how": "PurpleAir + regional O3 3 / NO2 10 ppb",
+      "pm25": 0.9,
+      "pm25_3h": 1.1,
+      "reading_time_utc": "2026-12-31T21:58+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 0.9,
-      "no2_ppb": 7.5,
+      "o3_ppb": 3.9,
+      "no2_ppb": 6.4,
       "formula": 2,
       "pm_only": 4,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 1 / NO2 8 ppb",
-      "pm25": 30.4,
-      "pm25_3h": 32.6,
-      "reading_time_utc": "2026-12-31T21:31+00:00"
+      "how": "PurpleAir + regional O3 4 / NO2 6 ppb",
+      "pm25": 30.0,
+      "pm25_3h": 32.1,
+      "reading_time_utc": "2026-12-31T21:59+00:00"
     },
     {
       "name": "Pembina",
@@ -73,19 +73,19 @@
         166965,
         249949
       ],
-      "eaqhi": 5,
+      "eaqhi": 4,
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 4.0,
-      "no2_ppb": 8.9,
-      "formula": 5,
+      "o3_ppb": 7.2,
+      "no2_ppb": 6.3,
+      "formula": 4,
       "pm_only": 5,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 4 / NO2 9 ppb",
-      "pm25": 48.2,
-      "pm25_3h": 76.3,
-      "reading_time_utc": "2026-12-31T21:30+00:00"
+      "how": "PurpleAir + regional O3 7 / NO2 6 ppb",
+      "pm25": 43.9,
+      "pm25_3h": 68.5,
+      "reading_time_utc": "2026-12-31T21:59+00:00"
     }
   ]
 }
