@@ -1,12 +1,34 @@
 [
   {
+    "station": "Breton",
+    "lat": 53.090278,
+    "lon": -114.460556,
+    "AQHI": 1,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "PurpleAir",
+    "pm25_est": 5.5,
+    "o3_3h": 8.4,
+    "no2_3h": 6.9,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead",
+    "purpleair_sensor_count": 1,
+    "purpleair_sensors": [
+      {
+        "sensor_index": 223771,
+        "name": "WCAS_Breton",
+        "distance_km": 0.006670677929748395,
+        "pm_corr": 5.500339213
+      }
+    ]
+  },
+  {
     "station": "Bruderheim",
     "lat": 53.80012,
     "lon": -112.9278,
     "AQHI": 3,
     "AQHI_type": "estimated",
     "pm25_source": "PurpleAir",
-    "pm25_est": 24.35,
+    "pm25_est": 28.27,
     "o3_3h": 7.0,
     "no2_3h": 12.7,
     "timestamp_utc": "2027-01-02T16:00:00+00:00",
@@ -16,19 +38,53 @@
         "sensor_index": 182585,
         "name": "HAMP-Josephburg",
         "distance_km": 13.505793236959072,
-        "pm_corr": 25.9425566343
+        "pm_corr": 31.2602179837
       },
       {
         "sensor_index": 175707,
         "name": "HAMP-Elk Island",
         "distance_km": 15.003335630109612,
-        "pm_corr": 21.9832826748
+        "pm_corr": 28.3358662614
       },
       {
         "sensor_index": 288726,
         "name": "HAMP-Partridge Hill",
         "distance_km": 19.4022717214189,
-        "pm_corr": 25.1111503176
+        "pm_corr": 23.8917525773
+      }
+    ]
+  },
+  {
+    "station": "Carrot Creek",
+    "lat": 53.621062,
+    "lon": -115.869155,
+    "AQHI": 1,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "PurpleAir",
+    "pm25_est": 4.63,
+    "o3_3h": 3.2,
+    "no2_3h": 8.5,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead",
+    "purpleair_sensor_count": 3,
+    "purpleair_sensors": [
+      {
+        "sensor_index": 79495,
+        "name": "WCAS_CarrotCreek",
+        "distance_km": 0.18366817097794014,
+        "pm_corr": 2.5403225806
+      },
+      {
+        "sensor_index": 296007,
+        "name": "WCAS_Peers",
+        "distance_km": 9.53338382316543,
+        "pm_corr": 32.8782287823
+      },
+      {
+        "sensor_index": 295465,
+        "name": "WCAS_FulhamSchool",
+        "distance_km": 19.714153714643594,
+        "pm_corr": 28.5683188212
       }
     ]
   },
@@ -39,23 +95,23 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 5.73,
+    "pm25_est": 4.62,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.205884+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.234722+00:00",
     "purpleair_sensor_count": 4,
     "purpleair_sensors": [
       {
         "sensor_index": 104952,
         "name": "Cochrane",
         "distance_km": 3.2673897140621357,
-        "pm_corr": 3.0693235097
+        "pm_corr": 1.7063492063
       },
       {
         "sensor_index": 298063,
         "name": "Fireside",
         "distance_km": 6.01460172946792,
-        "pm_corr": 10.4036384309
+        "pm_corr": 9.8275862069
       },
       {
         "sensor_index": 126359,
@@ -67,10 +123,23 @@
         "sensor_index": 319964,
         "name": "edd8",
         "distance_km": 18.15920568145157,
-        "pm_corr": 13.4274193548
+        "pm_corr": 10.7651133501
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
+  },
+  {
+    "station": "Drayton Valley",
+    "lat": 53.220056,
+    "lon": -114.983408,
+    "AQHI": 2,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 4.68,
+    "o3_3h": 4.2,
+    "no2_3h": 23.9,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
   },
   {
     "station": "E-BAM South Hill",
@@ -79,97 +148,182 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 11.78,
+    "pm25_est": 11.61,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.188267+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.219086+00:00",
     "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
         "sensor_index": 310819,
         "name": "Research Centre",
         "distance_km": 0.48559534096939816,
-        "pm_corr": 11.7741935484
+        "pm_corr": 11.6935483871
       },
       {
         "sensor_index": 320322,
         "name": "Riverbend Community Centre",
         "distance_km": 1.2982022892036171,
-        "pm_corr": 11.4990774908
+        "pm_corr": 12.6215805471
       },
       {
-        "sensor_index": 101047,
-        "name": "PA-1025",
-        "distance_km": 2.6570798442838464,
-        "pm_corr": 12.3546511628
+        "sensor_index": 57797,
+        "name": "Douglasdale",
+        "distance_km": 3.3037034302282264,
+        "pm_corr": 8.4578464107
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
+  },
+  {
+    "station": "Edmonton East",
+    "lat": 53.548212,
+    "lon": -113.368086,
+    "AQHI": 4,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 25.7,
+    "o3_3h": 1.2,
+    "no2_3h": 36.2,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
+  },
+  {
+    "station": "Edmonton Lendrum",
+    "lat": 53.4978,
+    "lon": -113.527,
+    "AQHI": 4,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 23.55,
+    "o3_3h": 0.4,
+    "no2_3h": 30.2,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
+  },
+  {
+    "station": "Edmonton McCauley",
+    "lat": 53.549509,
+    "lon": -113.48593,
+    "AQHI": 5,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 38.27,
+    "o3_3h": 0.3,
+    "no2_3h": 37.9,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
   },
   {
     "station": "Edmonton-Beverly",
     "lat": 53.56693,
     "lon": -113.39849,
-    "AQHI": 4,
+    "AQHI": 5,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 34.22,
+    "pm25_est": 40.59,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.212424+00:00",
-    "purpleair_sensor_count": 4,
+    "timestamp_utc": "2027-01-02T17:30:07.242177+00:00",
+    "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
         "sensor_index": 172951,
         "name": "Goldstick Park",
         "distance_km": 2.1137463525439864,
-        "pm_corr": 40.5949519231
+        "pm_corr": 39.2021276596
       },
       {
         "sensor_index": 277939,
         "name": "Goldbar",
         "distance_km": 2.427827848296649,
-        "pm_corr": 42.3703246295
-      },
-      {
-        "sensor_index": 123395,
-        "name": "ACA_Belmont",
-        "distance_km": 3.0599867876304265,
-        "pm_corr": 14.4335142469
+        "pm_corr": 44.5324629499
       },
       {
         "sensor_index": 24513,
         "name": "AQSU-D341",
         "distance_km": 4.630883683158629,
-        "pm_corr": 34.6700776288
+        "pm_corr": 36.1115031757
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
   },
   {
+    "station": "Edson",
+    "lat": 53.593611,
+    "lon": -116.392778,
+    "AQHI": 3,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 15.5,
+    "o3_3h": 0.8,
+    "no2_3h": 20.6,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
+  },
+  {
+    "station": "Genesee",
+    "lat": 53.306507,
+    "lon": -114.200347,
+    "AQHI": 2,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 13.53,
+    "o3_3h": 9.6,
+    "no2_3h": 14.6,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
+  },
+  {
+    "station": "Hinton-Drinnan",
+    "lat": 53.427301,
+    "lon": -117.544067,
+    "AQHI": 1,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 7.64,
+    "o3_3h": 0.5,
+    "no2_3h": 11.1,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
+  },
+  {
+    "station": "Hinton-Hillcrest",
+    "lat": 53.392736,
+    "lon": -117.584609,
+    "AQHI": 2,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 5.45,
+    "o3_3h": 6.1,
+    "no2_3h": 19.0,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
+  },
+  {
     "station": "Lac La Biche",
     "lat": 54.76516,
     "lon": -111.971449,
-    "AQHI": 4,
+    "AQHI": 3,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 31.98,
+    "pm25_est": 29.9,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.199111+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.228541+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 101383,
         "name": "LICA - Lac La Biche",
         "distance_km": 1.671585581145567,
-        "pm_corr": 26.4008468596
+        "pm_corr": 24.0111150318
       },
       {
         "sensor_index": 309766,
         "name": "Alberta Parks - Lakeland",
         "distance_km": 5.137997684866026,
-        "pm_corr": 49.1129032258
+        "pm_corr": 47.9838709677
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -181,17 +335,45 @@
     "AQHI": 1,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 2.53,
+    "pm25_est": 3.72,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.193832+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.223693+00:00",
     "purpleair_sensor_count": 1,
     "purpleair_sensors": [
       {
         "sensor_index": 4327,
         "name": "Didsbury",
         "distance_km": 14.008578000524988,
-        "pm_corr": 2.5281214848
+        "pm_corr": 3.7249582638
+      }
+    ],
+    "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
+  },
+  {
+    "station": "O\u2019Morrow Station 1",
+    "lat": 54.903682,
+    "lon": -112.843349,
+    "AQHI": 2,
+    "AQHI_type": "estimated_pm25_only",
+    "pm25_source": "PurpleAir",
+    "pm25_est": 15.39,
+    "o3_3h": null,
+    "no2_3h": null,
+    "timestamp_utc": "2027-01-02T17:30:07.351922+00:00",
+    "purpleair_sensor_count": 2,
+    "purpleair_sensors": [
+      {
+        "sensor_index": 223767,
+        "name": "ACA_O\u2019Morrow",
+        "distance_km": 0.004749700968738993,
+        "pm_corr": 14.9073747354
+      },
+      {
+        "sensor_index": 79371,
+        "name": "ACA_Poachers Landing",
+        "distance_km": 4.988035494712158,
+        "pm_corr": 20.1587301587
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -203,10 +385,10 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 18.86,
+    "pm25_est": 19.4,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.247285+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.324312+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
@@ -219,7 +401,7 @@
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 9.692509810984633,
-        "pm_corr": 37.834720121
+        "pm_corr": 38.9184897671
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -231,23 +413,23 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 17.16,
+    "pm25_est": 19.68,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.253897+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.359095+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 79371,
         "name": "ACA_Poachers Landing",
         "distance_km": 0.004930675992396872,
-        "pm_corr": 17.3982360923
+        "pm_corr": 20.1587301587
       },
       {
         "sensor_index": 223767,
         "name": "ACA_O\u2019Morrow",
         "distance_km": 4.985152657784274,
-        "pm_corr": 14.7794117647
+        "pm_corr": 14.9073747354
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -259,23 +441,23 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 13.62,
+    "pm25_est": 13.5,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.221507+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.293912+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 307172,
         "name": "PRAMP-Reno",
         "distance_km": 5.507504102832282,
-        "pm_corr": 13.4105960265
+        "pm_corr": 12.8846891788
       },
       {
         "sensor_index": 33137,
         "name": "PRAMP - Nampa",
         "distance_km": 19.63110909615097,
-        "pm_corr": 14.3827048586
+        "pm_corr": 15.7033426184
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -287,32 +469,58 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 12.08,
+    "pm25_est": 10.62,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.181394+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.212725+00:00",
     "purpleair_sensor_count": 3,
     "purpleair_sensors": [
       {
-        "sensor_index": 101047,
-        "name": "PA-1025",
-        "distance_km": 0.8539113252953959,
-        "pm_corr": 12.3546511628
+        "sensor_index": 57797,
+        "name": "Douglasdale",
+        "distance_km": 1.9183606563029703,
+        "pm_corr": 8.4578464107
       },
       {
         "sensor_index": 310819,
         "name": "Research Centre",
         "distance_km": 2.307643933408288,
-        "pm_corr": 11.7741935484
+        "pm_corr": 11.6935483871
       },
       {
         "sensor_index": 320322,
         "name": "Riverbend Community Centre",
         "distance_km": 3.0460482879676105,
-        "pm_corr": 11.4990774908
+        "pm_corr": 12.6215805471
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
+  },
+  {
+    "station": "St. Albert",
+    "lat": 53.626972,
+    "lon": -113.611917,
+    "AQHI": 5,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 28.33,
+    "o3_3h": 0.8,
+    "no2_3h": 41.5,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
+  },
+  {
+    "station": "Steeper",
+    "lat": 53.1325,
+    "lon": -117.091111,
+    "AQHI": 2,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 0.43,
+    "o3_3h": 32.5,
+    "no2_3h": 0.2,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
   },
   {
     "station": "Three Creeks 842",
@@ -321,10 +529,10 @@
     "AQHI": 2,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 18.71,
+    "pm25_est": 19.24,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.227089+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.300721+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
@@ -337,7 +545,7 @@
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 11.199228130755758,
-        "pm_corr": 37.834720121
+        "pm_corr": 38.9184897671
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
@@ -349,17 +557,17 @@
     "AQHI": 3,
     "AQHI_type": "estimated_pm25_only",
     "pm25_source": "PurpleAir",
-    "pm25_est": 20.91,
+    "pm25_est": 21.5,
     "o3_3h": null,
     "no2_3h": null,
-    "timestamp_utc": "2027-01-02T17:00:06.232500+00:00",
+    "timestamp_utc": "2027-01-02T17:30:07.307782+00:00",
     "purpleair_sensor_count": 2,
     "purpleair_sensors": [
       {
         "sensor_index": 307156,
         "name": "PRAMP-986-C",
         "distance_km": 1.1843490407390616,
-        "pm_corr": 37.834720121
+        "pm_corr": 38.9184897671
       },
       {
         "sensor_index": 33111,
@@ -369,5 +577,59 @@
       }
     ],
     "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
+  },
+  {
+    "station": "Wabamun",
+    "lat": 53.559462,
+    "lon": -114.465275,
+    "AQHI": 2,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 17.45,
+    "o3_3h": 0.7,
+    "no2_3h": 17.0,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
+  },
+  {
+    "station": "Wagner2",
+    "lat": 53.429444,
+    "lon": -114.380556,
+    "AQHI": 1,
+    "AQHI_type": "estimated_pm25_only",
+    "pm25_source": "PurpleAir",
+    "pm25_est": 0.78,
+    "o3_3h": null,
+    "no2_3h": null,
+    "timestamp_utc": "2027-01-02T17:30:07.266001+00:00",
+    "purpleair_sensor_count": 2,
+    "purpleair_sensors": [
+      {
+        "sensor_index": 78783,
+        "name": "WCAS_Wagner",
+        "distance_km": 0.6972847340068989,
+        "pm_corr": 0.6451612903
+      },
+      {
+        "sensor_index": 198809,
+        "name": "WCAS_Lakeview(AQSU-5203)",
+        "distance_km": 15.184751785095942,
+        "pm_corr": 3.8191881919
+      }
+    ],
+    "offline_reason": "no fresh reading of any parameter \u2014 station appears fully offline"
+  },
+  {
+    "station": "Woodcroft",
+    "lat": 53.564411,
+    "lon": -113.562583,
+    "AQHI": 4,
+    "AQHI_type": "mds_direct",
+    "pm25_source": "MDS",
+    "pm25_est": 12.31,
+    "o3_3h": 1.1,
+    "no2_3h": 34.9,
+    "timestamp_utc": "2027-01-02T15:30:00+00:00",
+    "offline_reason": "missing from government feed \u2014 using airshed's own MDS telemetry instead"
   }
 ]
