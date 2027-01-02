@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-02T20:31:42+00:00",
+  "generated_utc": "2027-01-02T21:02:40+00:00",
   "rule": "AQHI formula on town 3h PM2.5 + regional O3/NO2, raised to ceil(PM2.5/10) when that is 7+ (Alberta smoke rule); see scripts/community_eaqhi.py",
   "towns": [
     {
@@ -15,19 +15,19 @@
         91675,
         156679
       ],
-      "eaqhi": 1,
+      "eaqhi": 2,
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 15.0,
-      "no2_ppb": 8.3,
-      "formula": 1,
+      "o3_ppb": 17.1,
+      "no2_ppb": 7.2,
+      "formula": 2,
       "pm_only": 1,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 15 / NO2 8 ppb",
-      "pm25": 0.1,
-      "pm25_3h": 0.4,
-      "reading_time_utc": "2027-01-02T20:30+00:00"
+      "how": "PurpleAir + regional O3 17 / NO2 7 ppb",
+      "pm25": 0.0,
+      "pm25_3h": 0.3,
+      "reading_time_utc": "2027-01-02T21:01+00:00"
     },
     {
       "name": "Barrhead",
@@ -46,15 +46,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 6.8,
-      "no2_ppb": 10.1,
+      "o3_ppb": 7.9,
+      "no2_ppb": 8.8,
       "formula": 3,
-      "pm_only": 3,
+      "pm_only": 4,
       "set_by_local_pm": false,
-      "how": "PurpleAir + regional O3 7 / NO2 10 ppb",
-      "pm25": 29.0,
-      "pm25_3h": 33.4,
-      "reading_time_utc": "2027-01-02T20:29+00:00"
+      "how": "PurpleAir + regional O3 8 / NO2 9 ppb",
+      "pm25": 31.5,
+      "pm25_3h": 32.9,
+      "reading_time_utc": "2027-01-02T21:01+00:00"
     },
     {
       "name": "Pembina",
@@ -77,15 +77,15 @@
       "warning": null,
       "status": "ok",
       "method": "regional_gas",
-      "o3_ppb": 14.6,
-      "no2_ppb": 6.0,
+      "o3_ppb": 14.8,
+      "no2_ppb": 6.2,
       "formula": 2,
       "pm_only": 3,
       "set_by_local_pm": false,
       "how": "PurpleAir + regional O3 15 / NO2 6 ppb",
-      "pm25": 20.9,
-      "pm25_3h": 20.2,
-      "reading_time_utc": "2027-01-02T20:31+00:00"
+      "pm25": 22.4,
+      "pm25_3h": 20.5,
+      "reading_time_utc": "2027-01-02T21:01+00:00"
     }
   ]
 }
